@@ -59,6 +59,8 @@
               #html.summary[
                 #ms.title. #link(ms.url)[\[pdf\]]
               ]
+
+              #html.div(class: "abstract")[#ms.abstract]
             ]
           }
         ]
