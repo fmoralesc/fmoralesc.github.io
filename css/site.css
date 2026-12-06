@@ -1,7 +1,7 @@
 body {
-	margin: 0px;
+    margin: 0px;
     margin-bottom: 2em;
-	background-color: #f7f3d0;
+    background-color: #f7f3d0;
     hyphens: auto;
 }
 
@@ -10,15 +10,15 @@ body {
 }
 
 @media print {
-	#contact, nav {
-		display: none;
-	}
+    #contact, nav {
+        display: none;
+    }
 
-	h1 {
-		writing-mode: lr;
+    h1 {
+        writing-mode: lr;
         font-size: 3rem;
         line-height: 1.5;
-	}
+    }
 
     h2 {
         font-size: 1.3rem;
@@ -37,51 +37,51 @@ body {
 }
 
 #blocks { 
-	display:flex;
-	flex-direction: row;
-	align-items: flex-start;
-	font-family: "Jost*", 'Jost', sans-serif;
+    display:flex;
+    flex-direction: row;
+    align-items: flex-start;
+    font-family: "Jost*", 'Jost', sans-serif;
 }
 
 #sidebar {
-	display: flex;
-	flex-direction: column;
+    display: flex;
+    flex-direction: column;
 }
 
 #nav-links {
-	display: flex;
-	flex-direction: row;
-	padding: 1em;
+    display: flex;
+    flex-direction: row;
+    padding: 1em;
 }
 
 nav {
-	font-size: larger;
+    font-size: larger;
 }
 
 nav div {
-	margin-bottom: 0.3em;
+    margin-bottom: 0.3em;
 }
 
 
 h1 {
-	margin: 0;
-	padding: 0;
+    margin: 0;
+    padding: 0;
     writing-mode: vertical-lr;
     writing-mode: sideways-lr;
-	font-size: 4rem;
-	font-weight: normal;
-	min-width: 1.5em;
-	color: #505050;
-	white-space: nowrap;
+    font-size: 4rem;
+    font-weight: normal;
+    min-width: 1.5em;
+    color: #505050;
+    white-space: nowrap;
 }
 
 h1 a {
-	text-decoration: none;
-	color: black;
+    text-decoration: none;
+    color: black;
 }
 
 nav a {
-	color: #4d4d4d;
+    color: #4d4d4d;
 }
 
 nav .minor-nav {
@@ -172,32 +172,32 @@ nav .minor-nav {
 }
 
 h2, h3, h4 {
-	font-family: 'Jost*','Jost', sans-serif;
-	font-weight: normal;
+    font-family: 'Jost*','Jost', sans-serif;
+    font-weight: normal;
 }
 
 
 
 #content {
-	/* width:78ch; */
-	hyphens: auto;
-	text-align: justify;
-	padding-left: 1em;
-	font-family: "Adobe Caslon Pro", serif;
-	font-size: 12pt;
+    /* width:78ch; */
+    hyphens: auto;
+    text-align: justify;
+    padding-left: 1em;
+    font-family: "Adobe Caslon Pro", serif;
+    font-size: 12pt;
 }
 
 details {
-	margin-bottom:0.5em;
+    margin-bottom:0.5em;
 }
 
 details summary {
-	word-break: break-word;
+    word-break: break-word;
 }
 
 details .abstract {
-	font-size: 90%;
-	padding: 1em;
+    font-size: 90%;
+    padding: 1em;
 }
 
 .data {
@@ -205,19 +205,19 @@ details .abstract {
 }
 
 .dated-list {
-	display: flex;
-	flex-direction: column;
+    display: flex;
+    flex-direction: column;
 }
 
 .dated-li {
-	word-break: break-word;
-	display: flex;
-	margin-bottom: 0.5em;
+    word-break: break-word;
+    display: flex;
+    margin-bottom: 0.5em;
 }
 
 .dated-li-date {
-	width: 25ch;
-	font-size: 90%;
+    width: 25ch;
+    font-size: 90%;
     color: #303030;
 }
 
@@ -230,50 +230,50 @@ details .abstract {
 }
 
 .dated-li-details a {
-	word-break: break-all;
+    word-break: break-all;
 }
 
 .li-extra-info {
     margin-top: 0px;
-	font-size: 95%;
+    font-size: 95%;
 }
 
 #teaching-list li {
-	margin-bottom: 0.5em;
+    margin-bottom: 0.5em;
 }
 
 #image-self {
-	position: absolute;
-	/* bottom: 0; */
-	right: 0;
+    position: absolute;
+    /* bottom: 0; */
+    right: 0;
 }
 
 .multicol {
-	columns: 3;
-	column-width: 70ch;
+    columns: 3;
+    column-width: 70ch;
 }
 
 .wk-wrapper {
-	background: #ffe9aa;
-	padding: 1em;
-	font-family: 'Jost', sans-serif;
+    background: #ffe9aa;
+    padding: 1em;
+    font-family: 'Jost', sans-serif;
 }
 
 .wk-wrapper img {
-	width: 100%;
+    width: 100%;
 }
 
 .wk-wrapper h2 {
-	font-weight: 500;
+    font-weight: 500;
 }
 
 .wk-afil {
-	font-size: 90%;
-	color: #505050;
+    font-size: 90%;
+    color: #505050;
 }
 
 .wk-date {
-	margin-bottom: 1em;
+    margin-bottom: 1em;
 }
 
 @media print {
