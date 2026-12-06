@@ -2,10 +2,10 @@
 
 #let default_template(id, name, body) = [
   #document(id + ".html", title: [#website-name - #name])[
-    #html.html[
+    #html.html(lang: "en")[
       #html.head[
         #html.meta(charset: "utf-8")
-        #html.meta(name: "viewport", content: "width-device-with,initial-scale=1.0")
+        #html.meta(name: "viewport", content: "width=device-with,initial-scale=1.0")
         #html.title[#website-name - #name]
         #html.script(src:"https://kit.fontawesome.com/eaf4181511.js", crossorigin: "anonymous")
         #html.link(rel: "stylesheet", href: "https://indestructibletype.com/fonts/Jost.css", type: "text/css")
